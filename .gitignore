@@ -1,0 +1,7 @@
+build/
+*.bin
+*.elf
+*.hex
+.env
+secrets.h
+arduino_secrets.h
